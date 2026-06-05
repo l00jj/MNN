@@ -1,4 +1,4 @@
-<img>./img.jpg</img>当前图片是 UI 界面
+<img>/root/mnn/test_qwen3vl_1/img.jpg</img>当前图片是 UI 界面
 
 检测图中所有的栏目，栏目通常以整行卡片形式呈现，左侧有标题和副标题，右侧头像，给出以下信息的 JSON 格式输出
 
