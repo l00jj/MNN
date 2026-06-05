@@ -1,0 +1,9 @@
+<img>./img.jpg</img>当前图片是 UI 界面
+
+检测图中所有的栏目，栏目通常以整行卡片形式呈现，左侧有标题和副标题，右侧头像，给出以下信息的 JSON 格式输出
+
+title: 其栏目的主标题
+subtitle: 其栏目的副标题
+title_box: 找出的主标题位置范围 Box（边界框） bbox 坐标 [x1, y1, x2, y2]，坐标归一化到 0~999
+has_dialogue_icon: 是否存在对话 icon 不存在 false，否则就是 true
+dialogue_number: 对话数量
